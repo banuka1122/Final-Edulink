@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "679155223904",
+    "project_id": "edulink-3d698",
+    "storage_bucket": "edulink-3d698.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:679155223904:android:d6545645891742a7df2205",
+        "android_client_info": {
+          "package_name": "com.example.edulink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA72wEKRsPW41WPKLGf_jextkZcPsYWqLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
